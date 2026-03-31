@@ -12,6 +12,8 @@ Un **hub** con mis proyectos principales de analítica y visualización, present
 **Entregable:** dashboard interactivo (Tableau Public) + síntesis de hallazgos.  
 ➡️ Repo: https://github.com/Ruthpsegovia/Brecha-de-g-nero-en-empleo-HRST-en-Europa
 
+➡️ Dashboard (Tableau Public): https://public.tableau.com/app/profile/ruth.perez.segovia/viz/Brecha_genero_HRST_Europa_Marina-Ruth/BrechadegneroenempleoHRSTenEuropa
+
 ### 2) SQL para reporting y KPIs (MySQL) — Yaneli’s Music Awards
 **Objetivo:** modelado relacional + consultas SQL para métricas, rankings y KPIs reproducibles.  
 **Entregables:** dump MySQL + queries + diagrama relacional + documentación.  
